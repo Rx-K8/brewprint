@@ -1,0 +1,21 @@
+repos:
+  - repo: local
+    hooks:
+      - id: backend-ruff-check
+        name: backend ruff check
+        entry: bash -c 'cd backend && uv run ruff check .'
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: backend-ruff-format-check
+        name: backend ruff format check
+        entry: bash -c 'cd backend && uv run ruff format --check .'
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: backend-ty-check
+        name: backend ty check
+        entry: bash -c 'cd backend && uv run ty check'
+        language: system
+        pass_filenames: false
+        always_run: true
