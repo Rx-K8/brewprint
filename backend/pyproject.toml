@@ -3,7 +3,9 @@ name = "brewprint-backend"
 version = "0.1.0"
 description = "Brewprint backend API"
 requires-python = ">=3.12,<4.0"
-dependencies = []
+dependencies = [
+    "fastapi[standard]>=0.138.0",
+]
 
 [dependency-groups]
 dev = [
